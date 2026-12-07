@@ -84,3 +84,212 @@ Once you have completed both deliverables above, you will need to submit the lin
 - [Introduction to JSON Workshop slide deck](https://instructorc.github.io/site/slides/presentation/api.html)
 - [JSON Schema Examples Tutorial](https://www.mongodb.com/basics/json-schema-examples)
 
+***Deliverable 1*** 
+''' Json
+[
+  {
+  "artist_name": "Marvin Gaye",
+  "albums": [
+    { 
+      "AlbumID": 1,
+      "Album_Name": "What's Going ON",
+      "Album_Release_Year": "1971",
+      "Album_genre": "Soul"
+    }
+  ]
+},
+ {
+  "artist_name": "The Beach Boys",
+  "albums": [
+    { 
+      "AlbumID": 2,
+      "Album_Name": "Pet Sounds",
+      "Album_Release_Year": "1966",
+      "Album_genre": "Pop"
+    }
+  ]
+},
+ {
+  "artist_name": "Joni Mitchell",
+  "albums": [
+    { 
+      "AlbumID": 3,
+      "Album_Name": "Blue",
+      "Album_Release_Year": "1971",
+      "Album_genre": "Folk"
+    }
+  ]
+},
+ {
+  "artist_name": "Stevie Wonder",
+  "albums": [
+    { 
+      "AlbumID": 4,
+      "Album_Name": "Songs in the Key of Life",
+      "Album_Release_Year": "1976",
+      "Album_genre": "Funk"
+    }
+  ]
+},
+  {
+  "artist_name": "The Beatles",
+  "albums": [
+    { 
+      "AlbumID": 5,
+      "Album_Name": "Abbey Road",
+      "Album_Release_Year": "1969",
+      "Album_genre" : "Rock"
+    },
+      {
+      "AlbumID": 11,
+      "Album_Name": "Revolver",
+      "Album_Release_Year": "1966",
+      "Album_genre": "Rock"
+    }
+  ]
+},
+ {
+  "artist_name": "Nirvana",
+  "albums": [
+    { 
+      "AlbumID": 6,
+      "Album_Name": "Nevermind",
+      "Album_Release_Year": "1991",
+      "Album_genre": "Rock"
+    }
+  ]
+},
+ {
+  "artist_name": "Fleetwood Mac",
+  "albums": [
+    { 
+      "AlbumID": 7,
+      "Album_Name": "Rumours",
+      "Album_Release_Year": "1977",
+      "Album_genre": "Rock"
+    }
+  ]
+},
+ {
+  "artist_name": "Prince and the Revolution",
+  "albums": [
+    { 
+      "AlbumID": 8,
+      "Album_Name": "Purple Rain",
+      "Album_Release_Year": "1984",
+      "Album_genre": "Funk"
+    }
+  ]
+},
+ {
+  "artist_name": "Bob Dylan",
+  "albums": [
+    { 
+      "AlbumID": 9,
+      "Album_Name": "Blood on the Tracks",
+      "Album_Release_Year" : "1975",
+      "Album_genre": "Rock"
+    },
+      {
+      "AlbumID": 18,
+      "Album_Name": "Highway 61 Revisited",
+      "Album_Release_Year": "1965",
+      "Album_genre": "Rock"
+    }
+  ]
+},
+ {
+  "artist_name": "Lauryn Hill",
+  "albums": [
+    { 
+      "AlbumID": 10,
+      "Album_Name": "The Miseducation of Lauryn Hill",
+      "Album_Release_Year": "1998",
+      "Album_genre": "R&B"
+    }
+  ]
+},
+ {
+  "artist_name": "Michael Jackson",
+  "albums": [
+    { 
+      "AlbumID": 12,
+      "Album_Name": "Thriller",
+      "Album_Release_Year": "1982",
+      "Album_genre": "Pop"
+    }
+  ]
+},
+ {
+  "artist_name": "Aretha Franklin",
+  "albums": [
+    { 
+      "AlbumID": 13,
+      "Album_Name": "I Never Loved a Man the Way I Love You",
+      "Album_Release_Year": "1967",
+      "Album_genre": "Soul"
+    }
+  ]
+},
+ {
+  "artist_name": "The Rolling Stones",
+  "albums": [
+    { 
+      "AlbumID": 14,
+      "Album_Name": "Exile on Main Street",
+      "Album_Release_Year": "1972",
+      "Album_genre": "Rock"
+    }
+  ]
+},
+ {
+  "artist_name": "Public Enemy",
+  "albums": [
+    { 
+      "AlbumID": 15,
+      "Album_Name": "It Takes a Nation of Millions to Hold Us Back",
+      "Album_Release_Year": "1988",
+      "Album_genre": "Rap"
+    }
+  ]
+},
+ {
+  "artist_name": "The Clash",
+  "albums": [
+    { 
+      "AlbumID": 16,
+      "Album_Name": "London Calling",
+      "Album_Release_Year": "1979",
+      "Album_genre": "Rock"
+    }
+  ]
+},
+ {
+  "artist_name": "Kanye West",
+  "albums": [
+    { 
+      "AlbumID": 17,
+      "Album_Name": "My Beautiful Dark Twisted Fantasy",
+      "Album_Release_Year": "2010",
+      "Album_genre": "Rap"
+    }
+  ]
+},
+ {
+  "artist_name": "Kendrick Lamar",
+  "albums": [
+    { 
+      "AlbumID": 19,
+      "Album_Name": "To Pimp A Butterfly",
+      "Album_Release_Year": "2015",
+      "Album_genre": "Rap"
+    }
+  ]
+  }
+]
+'''
+
+***Deliverable2***
+
+  The main difference between relational and non-relational databases is how they store and organize information. MySQL is a relational database that stores information in separate tables and uses JOIN commands to connect related data. Although I understood how the tables were connected when looking at the diagram, writing the JOIN commands was sometimes difficult because of the syntax and matching IDs. MongoDB was easier for me to  understand because it allowed me to store an artist and their albums together in one document without connecting separate tables. 
+  One advantage of using MongoDB for this assignment is that all information about an artist and their albums can be obtained without using JOIN commands. I also found the JSON structure easier to follow because I mainly had to keep track of the brackets, commas, and related information. However, one disadvantage of MongoDB is keeping track of all of the brackets and commas. MySQL provides more control over data relationships through primary and foreign keys. Both databases have their advantages, but I found MongoDB easier to work with for this particular assignment.
